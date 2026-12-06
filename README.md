@@ -16,8 +16,8 @@
 ---
 
 ### 📈 GitHub Stats
-!![Riski's GitHub stats](https://github-readme-stats.vercel.app/api?username=Riskisaputra234&show_icons=true&theme=radical)
-
+![Profile Views](https://komarev.com/ghpvc/?username=Riskisaputra234&color=blue)
+![Followers](https://img.shields.io/github/followers/Riskisaputra234?style=social)
 <!--
 **Riskisaputra234/Riskisaputra234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
