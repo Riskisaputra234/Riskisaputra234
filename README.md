@@ -16,7 +16,7 @@
 ---
 
 ### 📈 GitHub Stats
-![Riski's GitHub stats](https://github-readme-stats.vercel.app/api?username=Riskisaputra234&show_icons=true&theme=radical)
+!![Riski's GitHub stats](https://github-readme-stats.vercel.app/api?username=Riskisaputra234&show_icons=true&theme=radical)
 
 <!--
 **Riskisaputra234/Riskisaputra234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
