@@ -2,7 +2,7 @@
 
 ### Junior Cybersecurity | Web Pentester | SOC Analyst
 
-📍 Karangnongko, Nalumsari, Jepara, Indonesia
+📍Jepara, Indonesia
 🎓 Self-Taught / Otodidak | Web Security Enthusiast
 
 ---
